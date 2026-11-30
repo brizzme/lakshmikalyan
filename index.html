@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lakshmi Kalyan Sunku — Technology &amp; Product Leader · Founder · Consultant</title>
+<meta name="description" content="Technology and product leader in Frankfurt. 22 years across wireless networks, clearing infrastructure, digital platforms and AI systems. Open to freelance, consulting and leadership roles." />
+<style>
+  @font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url('fonts/newsreader-latin-wght-normal.woff2') format('woff2');}
+  @font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url('fonts/newsreader-latin-wght-italic.woff2') format('woff2');}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url('fonts/space-grotesk-latin-wght-normal.woff2') format('woff2');}
+</style>
+<meta property="og:title" content="Lakshmi Kalyan Sunku — Technology &amp; Product Leader · Founder · Consultant" />
+<meta property="og:description" content="22 years across wireless networks, clearing infrastructure, digital platforms and AI systems. Frankfurt am Main." />
+<meta property="og:type" content="website" />
+<style>
+  :root{
+    --bone:#F6F4EF; --ink:#1B1A17; --rust:#A23A2A; --grey:#6B6860;
+    --grey2:#38352E; --grey3:#57534A; --faint:#8A867C;
+    --line:rgba(27,26,23,0.16); --line2:rgba(27,26,23,0.14); --line3:rgba(27,26,23,0.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bone);color:var(--ink);font-family:'Space Grotesk',sans-serif;-webkit-font-smoothing:antialiased;}
+  a{color:var(--rust);text-decoration:none;} a:hover{color:var(--ink);}
+  a:focus-visible,button:focus-visible{outline:1.5px solid var(--rust);outline-offset:3px;}
+  .serif{font-family:'Newsreader',serif;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,44px);}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(246,244,239,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav .in{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;padding:15px 0;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;}
+  .nav a{color:var(--grey);} .nav a:hover{color:var(--ink);}
+  .nav .brand{font-weight:600;color:var(--ink);letter-spacing:0.04em;}
+  .nav nav{display:flex;flex-wrap:wrap;gap:18px;}
+  .cta{display:inline-flex;align-items:stretch;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;}
+  .cta .b{background:var(--ink);color:var(--bone);padding:10px 16px;display:flex;align-items:center;}
+  .cta .a{background:var(--rust);color:#fff;padding:0 13px;display:flex;align-items:center;}
+
+  /* section furniture */
+  .eyebrow{font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--grey);}
+  section{scroll-margin-top:70px;}
+  .rule{border-top:1px solid var(--line);}
+
+  /* hero */
+  .hero{padding:clamp(48px,8vw,96px) 0 clamp(36px,5vw,60px);}
+  .hero .kicker{font-size:12px;letter-spacing:0.13em;text-transform:uppercase;color:var(--grey);margin-bottom:clamp(28px,4vw,44px);}
+  .hero h1{font-family:'Newsreader',serif;font-weight:400;letter-spacing:-0.02em;line-height:1.04;
+           font-size:clamp(40px,7.2vw,88px);margin:0;max-width:16ch;}
+  .hero h1 em{font-style:italic;color:var(--rust);}
+  .hero .sub{font-family:'Newsreader',serif;font-size:clamp(16px,1.9vw,20px);line-height:1.62;color:var(--grey2);max-width:62ch;margin:clamp(24px,3vw,34px) 0 0;}
+  .pillars{display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,44px);margin-top:clamp(32px,4vw,52px);padding-top:26px;border-top:1px solid var(--line2);}
+  .pillar{flex:1 1 220px;min-width:200px;}
+  .pillar .n{font-family:'Newsreader',serif;font-size:26px;color:var(--rust);line-height:1;}
+  .pillar .t{font-size:12.5px;letter-spacing:0.1em;text-transform:uppercase;margin-top:10px;}
+  .pillar .d{font-size:12.5px;color:var(--grey);margin-top:6px;line-height:1.55;}
+
+  /* marquee */
+  .mq{overflow:hidden;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  #track{display:flex;width:max-content;animation:sc 46s linear infinite;}
+  #track:hover{animation-play-state:paused;}
+  .mq .it{font-family:'Newsreader',serif;font-weight:500;font-size:15.5px;padding:0 clamp(20px,3vw,38px);border-left:1px solid var(--line2);white-space:nowrap;}
+  @keyframes sc{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* generic blocks */
+  .sec{padding:clamp(44px,6vw,80px) 0;border-top:1px solid var(--line);}
+  .sechead{margin-bottom:clamp(28px,4vw,44px);}
+  .cols{display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);}
+
+  /* profile */
+  .kv{font-size:12.5px;line-height:2;color:var(--grey);}
+  .kv b{color:var(--ink);font-weight:500;display:inline-block;min-width:96px;}
+  .lede{font-family:'Newsreader',serif;font-weight:400;line-height:1.16;letter-spacing:-0.012em;
+        font-size:clamp(26px,3.6vw,46px);margin:0;}
+  .lede span{color:var(--grey);}
+  .stats{display:flex;flex-wrap:wrap;gap:clamp(26px,4vw,56px);margin-top:clamp(30px,4vw,46px);padding-top:28px;border-top:1px solid var(--line2);}
+  .stat .n{font-family:'Newsreader',serif;font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1;}
+  .stat p{font-size:11.5px;color:var(--grey);margin:8px 0 0;max-width:22ch;line-height:1.5;letter-spacing:0.02em;}
+
+  /* capability cards */
+  .cards{display:flex;flex-wrap:wrap;gap:1px;background:var(--line2);margin-top:26px;}
+  .card{flex:1 1 280px;min-width:250px;background:var(--bone);padding:24px 22px;}
+  .card h4{font-family:'Newsreader',serif;font-weight:500;font-size:19px;margin:0 0 8px;}
+  .card p{font-size:13px;line-height:1.62;color:var(--grey3);margin:0;}
+
+  /* journey */
+  .act{display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,44px);padding:clamp(28px,4vw,42px) 0;border-top:1px solid var(--line2);}
+  .act .l{flex:0 0 auto;min-width:150px;}
+  .act .l .n{font-family:'Newsreader',serif;font-size:40px;line-height:1;color:var(--rust);}
+  .act .l .y{font-size:11.5px;margin-top:10px;color:var(--grey);letter-spacing:0.04em;}
+  .act .l .p{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;margin-top:8px;}
+  .act .r{flex:1 1 500px;min-width:280px;}
+  .act .r h3{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-0.01em;font-size:clamp(24px,2.8vw,34px);margin:0;}
+  .act .org{font-size:12px;margin-top:6px;letter-spacing:0.03em;color:var(--grey);}
+  .act .arc{font-size:12.5px;margin-top:10px;color:var(--grey3);line-height:1.6;max-width:62ch;}
+  .act .arc b{color:var(--ink);}
+  .act .body{font-family:'Newsreader',serif;font-size:clamp(16px,1.7vw,19px);line-height:1.6;color:var(--grey2);margin:18px 0 0;max-width:64ch;}
+  .act .proof{font-size:12px;margin-top:16px;color:var(--rust);letter-spacing:0.02em;}
+  .skills{margin-top:22px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line3);padding-top:16px;}
+  .srow{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;}
+  .srow .k{font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--grey);min-width:128px;}
+  .srow .k.new{color:var(--rust);}
+  .srow .v{font-size:12.5px;color:var(--grey3);line-height:1.8;}
+  .srow .v.new{color:var(--ink);font-weight:500;}
+  .tag{display:inline-block;background:rgba(162,58,42,0.1);color:var(--rust);font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;margin-bottom:10px;}
+
+  /* work */
+  .work{padding-bottom:clamp(40px,6vw,72px);margin-bottom:clamp(40px,6vw,72px);border-bottom:1px solid var(--line2);}
+  .work:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .work .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey);margin-bottom:24px;}
+  .work .meta .p{color:var(--rust);}
+  .work h3{flex:1 1 380px;min-width:280px;font-family:'Newsreader',serif;font-weight:400;letter-spacing:-0.01em;line-height:1.08;font-size:clamp(28px,4vw,52px);margin:0;}
+  .sai{flex:1 1 340px;min-width:280px;display:flex;flex-direction:column;gap:18px;}
+  .sai .k{font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--rust);margin-bottom:6px;}
+  .sai p{font-family:'Newsreader',serif;font-size:16px;line-height:1.6;color:var(--grey2);margin:0;}
+  .figs{display:flex;flex-wrap:wrap;gap:clamp(26px,5vw,60px);margin-top:36px;padding-top:28px;border-top:1px solid var(--line2);}
+  .fig .n{font-family:'Newsreader',serif;font-weight:500;font-size:clamp(32px,4vw,46px);line-height:1;}
+  .fig .n.r{color:var(--rust);}
+  .fig .n.sm{font-size:clamp(22px,2.5vw,30px);line-height:1.2;}
+  .fig p{font-size:11.5px;margin:8px 0 0;color:var(--grey);letter-spacing:0.03em;max-width:20ch;line-height:1.5;}
+  .stack{margin-top:24px;padding-top:18px;border-top:1px solid var(--line3);font-size:11.5px;color:var(--grey);line-height:1.9;letter-spacing:0.02em;}
+  .stack b{color:var(--ink);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;font-size:10.5px;margin-right:8px;}
+  .lens{margin-top:18px;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--rust);}
+  .lens span{color:var(--grey);letter-spacing:0.04em;text-transform:none;font-size:12.5px;}
+  .caveat{margin-top:16px;font-size:11.5px;color:var(--faint);line-height:1.65;max-width:76ch;font-style:italic;}
+
+  /* recs */
+  .recs{display:flex;flex-wrap:wrap;gap:1px;background:var(--line2);margin-top:32px;}
+  .rec{flex:1 1 300px;min-width:260px;background:var(--bone);padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;min-height:270px;}
+  .rec blockquote{margin:0;font-family:'Newsreader',serif;font-size:16px;line-height:1.55;color:var(--grey2);}
+  .rec .nm{font-weight:500;margin-top:24px;}
+  .rec .rl{font-size:11px;letter-spacing:0.05em;text-transform:uppercase;color:var(--grey);margin-top:4px;line-height:1.5;}
+  .rec .dt{font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-top:6px;}
+
+  /* education */
+  .edu{display:flex;flex-wrap:wrap;gap:1px;background:var(--line2);margin-top:28px;}
+  .edu .row{flex:1 1 460px;min-width:280px;background:var(--bone);padding:20px 22px;display:flex;justify-content:space-between;gap:16px;}
+  .edu .o{font-weight:500;} .edu .d{font-size:12.5px;color:var(--grey);margin-top:3px;}
+  .edu .y{color:var(--rust);font-size:12px;white-space:nowrap;}
+
+  /* contact */
+  .contact h2{font-family:'Newsreader',serif;font-weight:400;line-height:1.04;letter-spacing:-0.015em;font-size:clamp(32px,5.4vw,68px);margin:18px 0 0;}
+  .contact h2 em{font-style:italic;color:var(--rust);}
+  .mail{font-family:'Newsreader',serif;font-size:clamp(19px,2.6vw,30px);color:var(--ink);border-bottom:1px solid var(--line);display:inline-block;word-break:break-all;}
+  .links{display:flex;flex-wrap:wrap;gap:24px;margin-top:24px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;}
+  .links a{color:var(--ink);}
+  .foot{margin-top:clamp(40px,6vw,64px);padding-top:18px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:11px;letter-spacing:0.05em;text-transform:uppercase;color:var(--faint);}
+  .impressum{font-size:11px;color:var(--faint);line-height:1.7;max-width:80ch;margin-top:22px;}
+  @media(prefers-reduced-motion:reduce){#track{animation:none;}html{scroll-behavior:auto;}}
+
+  .avail{display:inline-block;margin-top:22px;border:1px solid var(--rust);color:var(--rust);font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 14px;}
+  .pnote{font-size:12px;color:var(--grey);margin:18px 0 0;}
+  .steps{margin:0;padding-left:20px;font-family:'Newsreader',serif;font-size:16px;line-height:1.58;color:var(--grey2);}
+  .steps li{margin-bottom:10px;} .steps b{color:var(--ink);font-weight:600;}
+  .pull{margin:30px 0 0;padding:18px 0 0 0;border-top:1px solid var(--line3);font-family:'Newsreader',serif;font-style:italic;font-size:clamp(18px,2.2vw,24px);line-height:1.4;color:var(--ink);max-width:54ch;}
+  table{display:block;overflow-x:auto;}
+
+  /* motion */
+  .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);}
+  .js .rv.in{opacity:1;transform:none;}
+  .js .hero .kicker,.js .hero h1,.js .hero .sub,.js .hero .avail,.js .hero .pillars,.js .hero .pnote{opacity:0;transform:translateY(14px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;}
+  .js .hero h1{animation-delay:.08s}.js .hero .sub{animation-delay:.2s}.js .hero .avail{animation-delay:.3s}.js .hero .pillars{animation-delay:.42s}.js .hero .pnote{animation-delay:.5s}
+  @keyframes up{to{opacity:1;transform:none;}}
+  .nav nav a{position:relative;}
+  .nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--rust);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;}
+  .nav nav a:hover::after{transform:scaleX(1);}
+  .card{transition:background .25s ease;} .card:hover{background:#EFECE4;}
+  .cta .a{transition:padding .2s ease;} .cta:hover .a{padding:0 18px;}
+  @media(prefers-reduced-motion:reduce){.js .rv,.js .hero *{opacity:1!important;transform:none!important;animation:none!important;transition:none!important;}}
+  @media(max-width:720px){.nav nav{display:none;} .dec td:first-child{min-width:0;width:34%;}}
+</style>
+</head>
+<body>
+
+<div class="nav"><div class="wrap in">
+  <a href="#top" class="brand">Lakshmi Kalyan Sunku</a>
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#work">Work</a>
+    <a href="#ai">AI</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#journey">Journey</a>
+    <a href="#words">Words</a>
+    <a href="#credentials">Credentials</a>
+  </nav>
+  <a class="cta" href="#contact"><span class="b">Get in touch</span><span class="a">→</span></a>
+</div></div>
+
+<!-- HERO -->
+<header id="top"><div class="wrap hero">
+  <div class="kicker">Technology &amp; Product Leader · Founder · Consultant — Frankfurt</div>
+  <h1>I make complex systems <em>actually</em> work.</h1>
+  <p class="sub">For 22 years, I've worked where business needs, complex engineering and dependable delivery meet — from global wireless networks and clearing infrastructure to revenue-generating digital platforms and applied AI.</p>
+  <div class="avail">Open to freelance projects, consulting and selected leadership roles</div>
+  <div class="pillars">
+    <div class="pillar"><div class="n serif">I</div><div class="t">Network Systems</div><div class="d">Wireless infrastructure at global scale</div></div>
+    <div class="pillar"><div class="n serif">II</div><div class="t">Capital Markets Infrastructure</div><div class="d">Clearing technology and enterprise transformation</div></div>
+    <div class="pillar"><div class="n serif">III</div><div class="t">Digital Platforms</div><div class="d">IoT, marketplaces, payments and product growth</div></div>
+    <div class="pillar"><div class="n serif">IV</div><div class="t">AI Systems &amp; Agents</div><div class="d">AI-led engineering, agentic workflows and trustworthy retrieval</div></div>
+  </div>
+</div></header>
+
+<!-- MARQUEE -->
+<div class="mq" aria-label="Employers, clients, institutions and own products"><div id="track">
+  <span class="it">Deutsche Börse</span><span class="it">Alcatel-Lucent</span><span class="it">Aricent</span><span class="it">Nash Technologies</span><span class="it">Ericsson</span><span class="it">BMW</span><span class="it">Nokia</span><span class="it">IIIT-Bangalore</span><span class="it">Duke University</span><span class="it">Ananthya GmbH</span><span class="it">Brizz.me</span><span class="it">Anvaya</span>
+  <span class="it">Deutsche Börse</span><span class="it">Alcatel-Lucent</span><span class="it">Aricent</span><span class="it">Nash Technologies</span><span class="it">Ericsson</span><span class="it">BMW</span><span class="it">Nokia</span><span class="it">IIIT-Bangalore</span><span class="it">Duke University</span><span class="it">Ananthya GmbH</span><span class="it">Brizz.me</span><span class="it">Anvaya</span>
+</div></div>
+
+<!-- PROFILE -->
+<section id="profile" class="sec" style="border-top:none;"><div class="wrap">
+  <div class="eyebrow sechead">01 — Profile</div>
+  <div class="cols">
+    <div style="flex:0 1 300px;min-width:250px;">
+      <div class="kv">
+        <b>Based</b> Frankfurt am Main, Germany<br/>
+        <b>Status</b> Permanent residence (Daueraufenthalt-EU)<br/>
+        <b>Languages</b> English (fluent) · German (B1) · Telugu · Hindi · Kannada<br/>
+        <b>Honour</b> <span style="color:var(--rust);">Aricent Presidential Award</span> — the engineering recipient; two awarded across 8,500 employees (FY09–10)<br/>
+        <b>Founder</b> Ananthya GmbH
+      </div>
+    </div>
+    <div style="flex:1 1 520px;min-width:300px;">
+      <h2 class="lede">Namaste, I'm Kalyan. I build products the way I spent 22 years building mission-critical systems — <span>find the real problem before building, measure before you trust, and never let an unreliable component own an irreversible decision.</span></h2>
+      <p style="font-size:14px;line-height:1.7;color:var(--grey3);max-width:66ch;margin-top:22px;">Engineering credibility from telecom, enterprise delivery from eleven years in clearing technology, and founder execution from taking a community platform from research to paying transactions. I bring these perspectives together — engineering depth, enterprise delivery experience and hands-on product ownership.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">22+</div><p>Years across telecom, capital markets, digital platforms and AI</p></div>
+        <div class="stat"><div class="n">4</div><p>Technology domains: networks, capital markets, digital platforms, AI</p></div>
+        <div class="stat"><div class="n">2</div><p>Deliberate retoolings — Data Science, then Product Management</p></div>
+        <div class="stat"><div class="n">10,000+</div><p>Registered members on the platform I founded (Oct 2026)</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- WORK -->
+<section id="work" class="sec"><div class="wrap">
+  <div class="eyebrow">02 — Selected Work</div>
+  <p style="font-size:14px;line-height:1.7;color:var(--grey3);max-width:70ch;margin:14px 0 clamp(28px,4vw,44px);">A founder-to-revenue platform, an enterprise transformation, two AI systems under pilot, an IoT proof of concept, and the telecom work the judgment was built on.</p>
+
+  <!-- 01 BRIZZ FLAGSHIP -->
+  <article class="work">
+    <div class="meta"><span class="p">Digital Platforms · 01 · Flagship</span><span>Brizz.me · Ananthya GmbH</span><span>2024—Now</span></div>
+    <div class="cols">
+      <h3>From my own pain point to a growing, revenue-generating community platform.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>About 300,000 Indians live in Germany (Destatis, 2024). Most of them find housing, events, services and practical help through scattered WhatsApp, Telegram and Facebook groups. I was one of them. <b>Complication:</b> the information exists, but finding it and acting on it is hard — and nobody had evidence of which problem to solve first.</p></div>
+        <div><div class="k">Outcome</div><p>Within about a year of launch, people were not only finding information on Brizz but paying through it. The remaining gap was rentals — the top-ranked need and the thinnest pillar — which is the problem BrizzBot (case 04) was built to solve.</p></div>
+        <div><div class="k">How — five decisions</div>
+          <ol class="steps">
+            <li><b>Discover before building.</b> Ran surveys and an aggregated analysis of 6,680 community-group messages from 2,063 participants across six German cities. Housing ranked first (1,186 messages), then student help (807), Germany–India travel (740) and events (486).</li>
+            <li><b>Define and launch.</b> Turned the research into a four-pillar marketplace — events, services, rentals, guides — with revenue deliberately gated on milestones. Launched in October 2025.</li>
+            <li><b>Fix the foundation.</b> After launch, growth stalled: the site was hard to find through search and the interface put people off. Rather than add features to a weak base, I led a full rebuild in January 2026 so that listings could be found, the product felt trustworthy, and people could pay by card or phone wallet.</li>
+            <li><b>Find the first growth engine.</b> Events and cinema listings became the first repeatable entry points, through organiser relationships and community distribution.</li>
+            <li><b>Design more than one way to earn.</b> Ticketing went live as the first transaction stream. Alongside it I designed sponsorship tiers, advertising placements and pay-per-activation partner campaigns, so a community platform has several revenue streams instead of depending on one.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r">10,000+</div><p>Registered members</p></div>
+      <div class="fig"><div class="n">500,000+</div><p>Website visits</p></div>
+      <div class="fig"><div class="n">26,000+</div><p>Tickets issued</p></div>
+      <div class="fig"><div class="n">350+</div><p>Events run through the platform</p></div>
+    </div>
+    <div class="stack"><b>Technology</b> Next.js (SSR + ISR) · Laravel · Tailwind · Stripe (Apple Pay / Google Pay) · React Native · Frankfurt data residency</div>
+    <div class="lens">Demonstrates &nbsp;<span>Discovery · product definition · technical turnaround · distribution · revenue-model design · AI-led engineering</span></div>
+    <div class="caveat">Member and ticket figures as of October 2026; events as of November 2026. For the past eight months, engineering has been one person plus AI tooling — see "How I build with AI".</div>
+  </article>
+
+  <!-- 02 DEUTSCHE BÖRSE -->
+  <article class="work">
+    <div class="meta"><span class="p">Capital Markets Infrastructure · 02</span><span>Deutsche Börse Group · Clearing IT · external consultant</span><span>2014—2018 · 2019—Present</span></div>
+    <div class="cols">
+      <h3>From monolith to microservices — keeping clearing correct while the system changed underneath it.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>Securities-financing clearing (repo, GC Pooling, securities lending) ran on a monolith that was being moved to microservices. <b>Complication:</b> business behaviour that used to live in one integrated system was now spread across services and interfaces, so functional testing designed for the monolith no longer proved the system was correct.</p></div>
+        <div><div class="k">Action</div><p>Led the functional-test workstream, coordinating 20+ contributors across business analysis, development, testing and neighbouring delivery clusters. Analysed and documented end-to-end business flows, service behaviour and interfaces. Co-designed the test framework from scratch, managed functional and timeline dependencies with related projects, and consolidated implementation and test status for programme stakeholders.</p></div>
+        <div><div class="k">Impact</div><p>The test framework went from first brainstorm to production use, giving the programme a repeatable way to show that the decomposed system still behaved correctly. In a separate, earlier programme, the T2S adaptations for the central counterparty were delivered with a zero-error production migration.</p></div>
+        <div><div class="k">Now</div><p>My current work as a functional analyst applies AI to the analysis itself: developing agents and automating analysis workflows.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r">20+</div><p>Contributors coordinated in the functional-test workstream</p></div>
+      <div class="fig"><div class="n">11 yrs</div><p>In clearing technology: developer, tester, automation lead, functional analyst</p></div>
+      <div class="fig"><div class="n sm">Zero-error</div><p>T2S CCP migration — a separate programme</p></div>
+    </div>
+    <blockquote class="pull">Complex transformations rarely fail because of one technical component. They get hard when requirements, interfaces, dependencies and ownership stop lining up.</blockquote>
+    <div class="lens">Demonstrates &nbsp;<span>Enterprise transformation · cross-team coordination · requirements and dependency management · regulated delivery</span></div>
+  </article>
+
+  <!-- 03 ANVAYA -->
+  <article class="work">
+    <div class="meta"><span class="p">AI Systems &amp; Agents · 03</span><span>Anvaya · Ananthya GmbH · under pilot</span><span>2026</span></div>
+    <div class="cols">
+      <h3>A retrieval system you can defend to an auditor.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>In a regulated financial-infrastructure team, a change lands — a regulation, a product launch, a change request — and analysts search scattered documents by hand to answer one question: what does this touch? <b>Complication:</b> a generic chatbot was the wrong answer. The documents cannot leave the customer's infrastructure, every claim has to trace to a page, and the EU AI Act's Article 50 disclosure duties have applied since August 2026.</p></div>
+        <div><div class="k">Action</div><p>The system had to give answers traceable to source documents. During testing I found the evaluation itself was unreliable: the benchmark had been partly built from what retrieval happened to return, and one answer key was factually wrong. I rebuilt it from the primary legal texts before optimising anything else. On that footing I built the engine: layout-aware parsing with page-level provenance, hybrid retrieval with a cross-encoder rerank, and two guardrails so that empty or weak evidence produces "the evidence isn't in the corpus" instead of a fluent guess. It runs fully on the customer's own hardware and model.</p></div>
+        <div><div class="k">Impact</div><p>A promising controlled result: 0.970 span recall on 11 source-verified questions, protected by a CI gate at 0.85. Twelve experiments were run against the frozen benchmark; five shipped and seven were rejected or held, including three techniques I expected to win.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r">0.970</div><p>Span recall on 11 source-verified questions</p></div>
+      <div class="fig"><div class="n">12 → 5</div><p>Experiments run; five survived the evaluation</p></div>
+      <div class="fig"><div class="n sm">Under pilot</div><p>Runs on the customer's hardware; no external API</p></div>
+    </div>
+    <div style="margin-top:34px;padding-top:26px;border-top:1px solid var(--line2);">
+      <div style="font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--rust);margin-bottom:14px;">Decision ledger — every change A/B'd against a frozen gold set</div>
+      <table style="width:100%;border-collapse:collapse;font-size:12.5px;">
+        <thead><tr style="text-align:left;color:var(--grey);font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;">
+          <th style="padding:8px 12px 8px 0;font-weight:500;border-bottom:1px solid var(--line2);">Change</th>
+          <th style="padding:8px 12px;font-weight:500;border-bottom:1px solid var(--line2);">Measured effect</th>
+          <th style="padding:8px 0 8px 12px;font-weight:500;border-bottom:1px solid var(--line2);white-space:nowrap;">Verdict</th>
+        </tr></thead>
+        <tbody style="color:var(--grey3);line-height:1.6;">
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">Layout-aware parsing</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Clean-text yield 0.01% → 99%; page-level citation provenance recovered</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);color:var(--rust);">Shipped</td></tr>
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">Hybrid retrieval + cross-encoder</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Load-bearing — ablation shows removing rerank drops verified recall 0.958 → 0.708</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);color:var(--rust);">Shipped</td></tr>
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">Recital penalty</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Context precision@5 0.261 → 0.668 (+156%); provision-type accuracy 0.70 → 1.00</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);color:var(--rust);">Shipped</td></tr>
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">Per-sub-query reranking</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Verified recall 0.970 → 0.788; two questions collapsed to zero</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);">Reverted same day</td></tr>
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">Wider retrieval (top-5 → top-10)</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Recall holds, precision 0.557 → 0.393; target questions did not move</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);">Rejected</td></tr>
+          <tr><td style="padding:11px 12px 11px 0;border-bottom:1px solid var(--line3);color:var(--ink);">LLM contextual headers</td><td style="padding:11px 12px;border-bottom:1px solid var(--line3);">Published technique, strong reported gains — measured a tie here, ingest 176s → 7,341s (~42×)</td><td style="padding:11px 0 11px 12px;border-bottom:1px solid var(--line3);">Flag off</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:11.5px;color:var(--faint);margin:14px 0 0;line-height:1.65;">Twelve experiments run; five shipped on measured wins, seven killed or held — including three techniques I fully expected to win. Every negative result written up with hypothesis, measurement and verdict.</p>
+    </div>
+    <div class="stack"><b>Stack</b> Docling parsing · Qwen3-Embedding-0.6B (multilingual DE↔EN) · Qdrant hybrid search · bge-reranker-v2-m3 · any OpenAI-compatible endpoint · FastAPI + Next.js · audit log with Article 50 labelling</div>
+    <div class="lens">Demonstrates &nbsp;<span>Customer-constraint discovery · measurement before features · honest reporting of the open gap</span></div>
+    <div class="caveat">A controlled evaluation on public EU capital-markets regulation (EMIR, CSDR, DORA, ECB oversight framework) used as a proxy corpus; no confidential material. It is not a compliance certification. Cross-document synthesis remains the open gap at 0.0–0.5 and is reported, not averaged in. Analyst time saved will be measured through the pilot and is not claimed here.</div>
+  </article>
+
+  <!-- 04 BRIZZBOT -->
+  <article class="work">
+    <div class="meta"><span class="p">AI Systems &amp; Agents · 04</span><span>BrizzBot · under pilot</span><span>2026</span></div>
+    <div class="cols">
+      <h3>The rentals already existed. They were just in WhatsApp.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>Research had ranked housing as the community's first need, yet rentals were the Brizz pillar that would not fill. <b>Complication:</b> a marketplace cold start. Thin inventory gives nobody a reason to visit, and no visitors gives nobody a reason to list.</p></div>
+        <div><div class="k">Action</div><p>The reframe: supply was not missing. People post rentals every day in WhatsApp groups, not in web forms. So this was a format and distribution problem, and the bet was supply first. Moving one post onto Brizz took a person to spot it, contact the poster for consent and re-key it — minutes per listing, and it did not scale. The rule became: automate the friction, not the consent. I built a WhatsApp-to-marketplace agent in which the model proposes meaning and deterministic code owns every irreversible decision — publish, delete, contact.</p></div>
+        <div><div class="k">Impact</div><p>A forwarded message becomes a structured listing with the original poster's recorded consent and no manual re-keying. It is under pilot on real German-language forwards. Along the way I cut a caption-parsing feature after four review rounds exposed a class of critical failures, choosing a narrow, safe pilot over feature breadth.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r sm">Model proposes,<br/>code decides</div><p>Trust boundary for irreversible actions</p></div>
+      <div class="fig"><div class="n sm">Supply first</div><p>The deliberate cold-start bet</p></div>
+      <div class="fig"><div class="n">500+</div><p>Deterministic tests behind a CI gate</p></div>
+    </div>
+    <div class="stack"><b>Stack</b> TypeScript monorepo · Meta WhatsApp Cloud API · Claude extraction · MCP tool server · schema-validated tool contracts · write-ahead journal · idempotent replay</div>
+    <div class="lens">Demonstrates &nbsp;<span>Cold-start strategy · problem reframing · scope discipline · trust and consent design</span></div>
+    <div class="caveat">Pilot on a sender allowlist. Listing growth will be measured through the pilot and is not claimed here.</div>
+  </article>
+
+  <!-- 05 VINEYARD -->
+  <article class="work">
+    <div class="meta"><span class="p">Digital Platforms · 05</span><span>Smart vineyard monitoring · Mainz · freelance</span><span>Jul 2018—Jun 2019</span></div>
+    <div class="cols">
+      <h3>Telling dry soil apart from a dead sensor.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>A vineyard client in Mainz wanted a better basis for irrigation and day-to-day cultivation decisions than walking the rows. <b>Complication:</b> a field alert is only useful if the grower can trust that the sensor behind it is still reporting.</p></div>
+        <div><div class="k">Action</div><p>As IoT Solutions Architect, designed the sensing-to-dashboard architecture for a one-acre proof of concept: soil moisture, soil temperature, ambient temperature, humidity and atmospheric pressure, with sensor data carried over LoRaWAN into an AWS ingestion pipeline and shown in a web dashboard and mobile app.</p></div>
+        <div><div class="k">Impact</div><p>Growers could see how rain or irrigation changed soil moisture, and the dashboard showed when each sensor last reported, so a dry-soil alert could be told apart from a sensor that had gone offline.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r">5</div><p>Field parameters measured</p></div>
+      <div class="fig"><div class="n sm">1 acre</div><p>Proof-of-concept scope</p></div>
+      <div class="fig"><div class="n sm">LoRaWAN → AWS</div><p>Field to dashboard and mobile app</p></div>
+    </div>
+    <div class="lens">Demonstrates &nbsp;<span>IoT solution architecture · field-to-cloud data flow · designing for sensor failure</span></div>
+    <div class="caveat">A proof of concept, delivered during a one-year freelance engagement away from clearing technology.</div>
+  </article>
+
+  <div class="eyebrow" style="margin:clamp(34px,5vw,54px) 0 clamp(20px,3vw,30px);">Network Systems — where the judgment came from</div>
+
+  <!-- 06 KOREA -->
+  <article class="work">
+    <div class="meta"><span class="p">Network Systems · 06</span><span>Alcatel-Lucent · South Korea</span><span>2008—2011</span></div>
+    <div class="cols">
+      <h3>Keeping a 40M-subscriber network standing.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>KT and SKT ran roughly 8,000 Alcatel-Lucent NodeBs serving 40 million subscribers. <b>Complication:</b> new modem cards and 3GPP releases had to land on that live network without service impact, with an estimated $30M in penalties exposed.</p></div>
+        <div><div class="k">Action</div><p>Led Level-3 NodeB support for the Korean market: root-caused field issues within turnaround time and co-developed a defence-feature strategy with the operators and Ericsson-LG.</p></div>
+        <div><div class="k">Impact</div><p>Ticket volume and investigation lead time fell, releases went out defect-free, and proactive monitoring replaced firefighting. The client's project lead put a recommendation on record.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r">~$30M</div><p>Estimated penalties avoided</p></div>
+      <div class="fig"><div class="n">40M</div><p>Subscribers kept online</p></div>
+      <div class="fig"><div class="n sm">Presidential Award</div><p>The engineering recipient; two awarded across 8,500 employees</p></div>
+    </div>
+  </article>
+
+  <!-- 07 NASH -->
+  <article class="work">
+    <div class="meta"><span class="p">Network Systems · 07</span><span>Nash Technologies · Nuremberg</span><span>2012—2014</span></div>
+    <div class="cols">
+      <h3>A 14-day test cycle, cut to half a day.</h3>
+      <div class="sai">
+        <div><div class="k">Situation</div><p>Dual-mode Small Cell (LTE + WCDMA) verification at Ericsson's labs was manual: bring-up, sanity and regression testing took 14 days per cycle. <b>Complication:</b> the programme had slipped off track for its customer trial.</p></div>
+        <div><div class="k">Action</div><p>Led a cross-functional stabilisation team and delivered an automated target-testing framework with commit tests. Co-authored the company's Connected-Auto and IoT services strategy.</p></div>
+        <div><div class="k">Impact</div><p>Test lead time fell to under half a day, manual regression effort dropped by about half, and the programme returned to track for customer trial. Ericsson R&amp;D Finland came on as a new customer.</p></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><div class="n r sm">14 days → ½ day</div><p>Test cycle lead time</p></div>
+      <div class="fig"><div class="n">~50%</div><p>Manual regression effort removed</p></div>
+      <div class="fig"><div class="n sm">Back on track</div><p>Programme recovered for customer trial</p></div>
+    </div>
+  </article>
+</div></section>
+
+<!-- AI -->
+<section id="ai" class="sec"><div class="wrap">
+  <div class="eyebrow sechead">03 — How I Build with AI</div>
+  <div class="cols">
+    <h2 class="lede" style="flex:1 1 380px;min-width:280px;font-size:clamp(24px,3vw,38px);">AI-led, human-governed engineering. <span>The advantage is not that AI writes code — it is knowing how to organise the work so a very small team can ship.</span></h2>
+    <div style="flex:1 1 380px;min-width:280px;">
+      <p style="font-family:'Newsreader',serif;font-size:17px;line-height:1.62;color:var(--grey2);margin:0;">For the past eight months, I've been responsible for engineering delivery on Brizz, working extensively with AI-assisted development tools. AI helps with implementation, analysis, documentation, testing and code review. I remain responsible for architecture, technical decisions, quality checks and releases.</p>
+      <p style="font-family:'Newsreader',serif;font-size:17px;line-height:1.62;color:var(--grey2);margin:14px 0 0;">The approach combines the execution speed of AI-assisted engineering with human ownership of the things that matter in production.</p>
+      <p style="font-size:13px;line-height:1.65;color:var(--grey3);margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line3);"><b style="color:var(--rust);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;font-size:10.5px;">Example</b>&nbsp; On BrizzBot, every reported defect had to be reproduced with a failing test before it was fixed. That review caught listing-deletion and mis-publish bugs before any real user was exposed.</p>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card"><h4>Brizz — building software with AI</h4><p>Architecture, implementation, review and iteration across a live commercial platform, with AI-assisted code review and a human release decision on every change.</p></div>
+    <div class="card"><h4>BrizzBot — agents doing operational work</h4><p>Unstructured customer messages become an executable workflow, with consent and deterministic controls around every sensitive action.</p></div>
+    <div class="card"><h4>Anvaya — AI you can check</h4><p>Retrieval quality is measured, sources are cited to the page, and an evaluation gate stops unsupported answers being treated as reliable.</p></div>
+  </div>
+</div></section>
+
+<!-- CAPABILITIES -->
+<section id="capabilities" class="sec"><div class="wrap">
+  <div class="eyebrow sechead">04 — Where I Add Value</div>
+  <div class="cards">
+    <div class="card"><h4>Business &amp; technology leadership</h4><p>Understanding the business problem, aligning teams, surfacing dependencies and guiding decisions.</p></div>
+    <div class="card"><h4>Architecture &amp; engineering depth</h4><p>Microservices, APIs, system integration, reliability, test automation and production readiness.</p></div>
+    <div class="card"><h4>Product innovation &amp; AI-led execution</h4><p>Customer discovery, AI-assisted engineering, agent workflows and measured quality.</p></div>
+  </div>
+  <div class="eyebrow" style="margin:clamp(34px,5vw,52px) 0 0;">How I Can Help</div>
+  <div class="cards">
+    <div class="card"><h4>Transformation &amp; delivery consulting</h4><p>Complex systems, integrations, platform modernisation and cross-team delivery, including regulated environments.</p></div>
+    <div class="card"><h4>Product &amp; platform leadership</h4><p>From discovery and roadmap to launch, growth, monetisation and operational improvement.</p></div>
+    <div class="card"><h4>AI-enabled product development</h4><p>Practical agent-assisted workflows and AI systems with clear controls and human oversight.</p></div>
+  </div>
+</div></section>
+
+<!-- JOURNEY -->
+<section id="journey" class="sec"><div class="wrap">
+  <div class="eyebrow">05 — The Journey, in Four Acts</div>
+  <div style="font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--grey);margin-top:10px;">Skills accumulate. Nothing is discarded.</div>
+
+  <div class="act" style="margin-top:26px;">
+    <div class="l"><div class="n">01</div><div class="y">2004 — 2014</div><div class="p">Network Systems</div></div>
+    <div class="r">
+      <h3>Systems &amp; Wireless</h3>
+      <div class="org">Aricent · Alcatel-Lucent · Nash Technologies</div>
+      <p class="body">Software Engineer to Senior Technical Leader, Bangalore then Nuremberg. Integration and Level-3 support for WCDMA networks across Korea, China, New Zealand and the US. Grew a one-person engagement into a 15-person team generating about €2.5M a year.</p>
+      <div class="skills"><div class="srow"><span class="k new">Gained</span><span class="v new">Systems integration · Field problem-solving · Team leadership · Test automation · Global client delivery</span></div></div>
+    </div>
+  </div>
+
+  <div class="act">
+    <div class="l"><div class="n">02</div><div class="y">2014 — 2018 · 2019 — Present</div><div class="p">Capital Markets Infrastructure</div></div>
+    <div class="r">
+      <h3>Clearing Technology</h3>
+      <div class="org">Deutsche Börse Group — Functional Analyst (external consultant)</div>
+      <p class="body">Developer, tester, test-automation lead, then functional analyst across repo, GC Pooling and securities-lending clearing. Led 20+ people through the monolith-to-microservices migration. Now applying AI to functional analysis: developing agents and automating workflows.</p>
+      <div class="skills"><div class="srow"><span class="k new">Gained</span><span class="v new">Clearing domain · Regulated-infrastructure rigour · Business acceptance · Migration leadership · AI in enterprise workflows</span></div></div>
+    </div>
+  </div>
+
+  <div class="act">
+    <div class="l"><div class="n">03</div><div class="y">2016 — 2024</div><div class="p">Bridge</div></div>
+    <div class="r">
+      <span class="tag">Studies completed alongside full-time work</span>
+      <h3>The Reinvention</h3>
+      <div class="org">MIT · freelance IoT · IIIT-Bangalore · Liverpool John Moores · Duke University</div>
+      <p class="body">IoT first — certifications from 2016, then a full year of freelance IoT work in 2018–19, away from clearing. Then Data Science (PG Diploma at IIIT-B, 3.89/4.0, and an MSc at Liverpool John Moores) and Product Management at Duke in 2024.</p>
+      <div class="skills"><div class="srow"><span class="k new">Gained</span><span class="v new">IoT architecture · Machine learning &amp; NLP · Statistical thinking · Product discovery · GTM &amp; roadmapping</span></div></div>
+    </div>
+  </div>
+
+  <div class="act">
+    <div class="l"><div class="n">04</div><div class="y">2025 — Now</div><div class="p">Digital Platforms · AI Systems &amp; Agents</div></div>
+    <div class="r">
+      <h3>Founder &amp; Builder</h3>
+      <div class="org">Ananthya GmbH · Brizz.me · BrizzBot · Anvaya</div>
+      <p class="body">Founded a product company in Frankfurt and built three things: Brizz, a community platform with paying transactions; BrizzBot, a WhatsApp agent that turns messages into listings; and Anvaya, a retrieval engine built to be audited.</p>
+      <div class="skills"><div class="srow"><span class="k new">Gained</span><span class="v new">Agent architecture &amp; MCP · Retrieval engineering · Evaluation harnesses · AI-led engineering · Founder operations</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- WORDS -->
+<section id="words" class="sec"><div class="wrap">
+  <div class="eyebrow">06 — In Their Words</div>
+  <p style="font-size:13.5px;color:var(--grey);max-width:60ch;margin-top:12px;line-height:1.7;">Verbatim LinkedIn recommendations — a client, a senior sales leader and a direct manager.</p>
+  <div class="recs">
+    <figure class="rec">
+      <blockquote>"Smart, reliable, kind, autonomous, able to work under high pressure — it was not only my perception, this was also reported by our South Korean partner. His work was so impressive he received the Aricent Group Presidential Award."</blockquote>
+      <div><div class="nm">Thierry Salaun</div><div class="rl">Customer Project Manager, Nokia — was Kalyan's client</div><div class="dt">Recommendation · 2015</div></div>
+    </figure>
+    <figure class="rec">
+      <blockquote>"His strong focus on solutions and excellent communication enabled him to continuously provide very good results. He worked extremely well in international environments. Somebody one can always count on."</blockquote>
+      <div><div class="nm">Markus Ermer</div><div class="rl">SVP, Head of Sales, Azcom — senior leader</div><div class="dt">Recommendation · 2015</div></div>
+    </figure>
+    <figure class="rec">
+      <blockquote>"The spark in Lakshmi was very evident. He has always stood out for his intelligence, total dedication and passion for innovation — unafraid to speak up and stand by his brilliant ideas."</blockquote>
+      <div><div class="nm">Suchitra Mishra</div><div class="rl">Managed Kalyan directly</div><div class="dt">Recommendation · 2015</div></div>
+    </figure>
+  </div>
+</div></section>
+
+<!-- CREDENTIALS -->
+<section id="credentials" class="sec"><div class="wrap">
+  <div class="eyebrow">07 — Education &amp; Credentials</div>
+  <div class="edu">
+    <div class="row"><div><div class="o">Duke University (UpGrad)</div><div class="d">PG Certificate — Product Management</div></div><div class="y">2024</div></div>
+    <div class="row"><div><div class="o">Liverpool John Moores University</div><div class="d">MSc Data Science</div></div><div class="y">2021</div></div>
+    <div class="row"><div><div class="o">IIIT-Bangalore</div><div class="d">PG Diploma Data Science — 3.89/4.0</div></div><div class="y">2020</div></div>
+    <div class="row"><div><div class="o">Visvesvaraya Technological University</div><div class="d">B.E. Electronics &amp; Communication</div></div><div class="y">2004</div></div>
+    <div class="row"><div><div class="o">MIT Professional Education</div><div class="d">Internet of Things — Roadmap to a Connected World</div></div><div class="y">2016</div></div>
+    <div class="row"><div><div class="o">Microsoft · Columbia (edX) · Axelta</div><div class="d">Azure IoT · Data Science Essentials · Statistical Thinking · Certified IoT Professional</div></div><div class="y">2016–17</div></div>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<footer id="contact" class="sec contact"><div class="wrap">
+  <div class="cols">
+    <div style="flex:1 1 420px;min-width:280px;">
+      <div class="eyebrow">08 — Let's Work Together</div>
+      <h2>Have a difficult problem worth solving? <em>Let's talk.</em></h2>
+      <p style="font-size:14px;line-height:1.7;color:var(--grey3);max-width:52ch;margin-top:22px;">I like problems where business need, technology and execution meet — improving a complex existing system, building a new digital product, or finding practical ways to bring AI into everyday work.</p>
+      <p style="font-size:14px;line-height:1.7;color:var(--grey3);max-width:52ch;margin-top:12px;">Open to freelance consulting, interim engagements and suitable senior product or technology roles. Based in Frankfurt am Main; remote and hybrid across Germany and Europe.</p>
+    </div>
+    <div style="flex:1 1 340px;min-width:280px;">
+      <div class="eyebrow" style="margin-bottom:12px;">Email</div>
+      <a class="mail" href="mailto:lk.sunku@ananthya.com">lk.sunku@ananthya.com</a>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/kalyansunku/">LinkedIn ↗</a>
+        <a href="https://brizz.me">Brizz.me ↗</a>
+      </div>
+    </div>
+  </div>
+  <p class="impressum"><a href="impressum.html">Impressum</a> &nbsp;·&nbsp; <a href="datenschutz.html">Datenschutz / Privacy</a></p>
+  <div class="foot">
+    <span>© 2026 Lakshmi Kalyan Sunku · Ananthya GmbH</span>
+    <span>22 years · 4 technology domains · still building</span>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var els=document.querySelectorAll('.work,.act,.cards,.figs,.recs,.edu,.sechead,.lede,.stats');
+  if(!('IntersectionObserver' in window)){return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.05});
+  els.forEach(function(el){el.classList.add('rv');io.observe(el);});
+  function num(el){var t=el.textContent.trim();var m=t.match(/^([\d,]+)(\+?)$/);if(!m)return;var end=parseInt(m[1].replace(/,/g,''),10);if(end<100)return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var st=null;function f(ts){if(!st)st=ts;var k=Math.min((ts-st)/1100,1);k=1-Math.pow(1-k,3);el.textContent=Math.round(end*k).toLocaleString('en-US')+m[2];if(k<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){num(e.target);io2.unobserve(e.target);}});},{threshold:0.6});
+  document.querySelectorAll('.fig .n,.stat .n').forEach(function(el){io2.observe(el);});
+})();
+</script>
+</body>
+</html>
